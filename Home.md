@@ -1,4 +1,4 @@
-Welcome to the AnimCache wiki!
+Welcome to the AnimCache wiki! \
 This is where contains all the information about AnimCache on how to use on your animation workflow.
 
 For bug report please see [Issues](https://github.com/zNightlord/AnimCache-user/issues) \
