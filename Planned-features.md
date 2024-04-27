@@ -1,1 +1,0 @@
-### Split mesh, create proxy objects
