@@ -7,7 +7,7 @@ Discord server that you may find me active:
 - Bforartists [server](discord.gg/FWaaCU)
 - Erindale.xyz [server](discord.com/invite/erindalexyz)
 
-X (formerly Twitter): @znightTrung
+X (formerly Twitter): [@znightTrung](twitter.com/znightTrung)
 
 ### Support
 You can support me through [Kofi](https://ko-fi.com/znight#checkoutModal)
