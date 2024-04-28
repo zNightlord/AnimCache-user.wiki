@@ -4,8 +4,8 @@ Beside this page to contact me.
 You can also find me on \
 Discord: @znighttrung \
 Discord server that you may find me active: 
-- Bforartists 
-- Erindale 
+- Bforartists [server](discord.gg/FWaaCU)
+- Erindale.xyz [server](discord.com/invite/erindalexyz)
 
 X (formerly Twitter): @znightTrung
 
