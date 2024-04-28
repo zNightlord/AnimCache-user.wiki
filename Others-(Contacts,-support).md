@@ -9,5 +9,6 @@ Discord server that you may find me active:
 
 X (formerly Twitter): [@znightTrung](twitter.com/znightTrung)
 
-### Support
+### Support me
 You can support me through [Kofi](https://ko-fi.com/znight#checkoutModal)
+That helps me create more addon ideas in the future.
