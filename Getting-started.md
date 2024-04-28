@@ -31,7 +31,7 @@ On top there are preview mode buttons:
 - Deform: original rig mesh, default.
 
 ### Others buttons
-#### Fit frame range
+Fit frame range
 - Scene: take your current scene start and end to your active cache shot.
 - Shot: take your active Blender shot start and end to your active cache shot.
 
