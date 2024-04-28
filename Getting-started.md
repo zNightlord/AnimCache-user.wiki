@@ -2,8 +2,8 @@
 To get started, download the addon from Gumroad, Kofi or Blender Market then you have an archive zip file to install.
 
 ## Install the addon
-Open Blender go to Edit > User Preferences. 
-Go to the addon panel and press install addon button. 
+Open Blender go to Edit > User Preferences. \
+Go to the addon panel and press install addon button. \
 A file explorer pops up depends on your operator system, naviagte to where you placed the zip file and install it.
 
 ## General Interface
