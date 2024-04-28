@@ -1,10 +1,17 @@
 # Getting started
-To get started, install the addon
+To get started, download the addon from Gumroad, Kofi or Blender Market then you have an archive zip file to install.
+
 ## Install the addon
+Open Blender go to Edit > User Preferences. 
+Go to the addon panel and press install addon button. 
+A file explorer pops up depends on your operator system, naviagte to where you placed the zip file and install it.
 
 ## General Interface
+*This is the interface of the addon*
 
 ## How to use
+The addon is relatively simple, first you need to tell it what armature rig should use to cache.
+
 ### Initialize your armature, rig
 - In the 3D Viewport, open the N-panel, go to Animation, you can see the AnimCache panel  
 - If you aren't select an armature object, select one. "Initialize" button will display, press it.
@@ -16,14 +23,24 @@ To get started, install the addon
 ### Cache and remove cache
 - You have a shot created, select one, the number properties next to its name is start and end frame. 
 - Change that to your frame range you need to cache.
-- Under there is a Cache button, press it to cache, for removing the cache press
- 
+- Under there is a Cache button, press it to cache, next to it for removing the cache press the *trash can icon* 🗑️ button.
+### Preview the cache
+On top there are preview mode buttons:
+- Cache: please select this to preview the cached shot
+- Proxy: preview the proxy objects for performance.
+- Deform: original rig mesh, default.
+
+### Others buttons
+#### Fit frame range
+- Scene: This will take your current scene start and end to your active cache shot.
+- Shot: This will take your active Blender shot start and end to your active cache shot.
 
 # Extras
 ## Advanced Settings
 - Toggle between the armature and geometry nodes object that cache for debugging
-- - Collections and Geometry Node Object
+- Collections and Geometry Node Object
 - Update frame changes checkbox
 
 ## Planned Features
 - Split to Proxy objects
+- Others caching workflows
