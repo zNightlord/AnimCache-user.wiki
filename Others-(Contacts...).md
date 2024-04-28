@@ -8,3 +8,7 @@ Discord server that you may find me active:
 - Erindale 
 
 X (formerly Twitter): @znightTrung
+
+### Support
+You can support me through Kofi
+ko-fi.com/zNight
