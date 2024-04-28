@@ -32,8 +32,8 @@ On top there are preview mode buttons:
 
 ### Others buttons
 #### Fit frame range
-- Scene: This will take your current scene start and end to your active cache shot.
-- Shot: This will take your active Blender shot start and end to your active cache shot.
+- Scene: take your current scene start and end to your active cache shot.
+- Shot: take your active Blender shot start and end to your active cache shot.
 
 # Extras
 ## Advanced Settings
