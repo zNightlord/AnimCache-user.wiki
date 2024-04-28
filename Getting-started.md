@@ -30,7 +30,7 @@ On top there are preview mode buttons:
 - Proxy: preview the proxy objects for performance.
 - Deform: original rig mesh, default.
 
-### Others buttons
+## Others buttons
 Fit frame range
 - Scene: take your current scene start and end to your active cache shot.
 - Shot: take your active Blender shot start and end to your active cache shot.
