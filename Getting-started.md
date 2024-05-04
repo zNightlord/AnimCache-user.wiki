@@ -7,6 +7,7 @@ Go to the addon panel and press install addon button. \
 A file explorer pops up depends on your operator system, naviagte to where you placed the zip file and install it.
 
 ## General Interface
+![image](https://github.com/zNightlord/AnimCache-user/assets/61040487/391dbe26-0da2-4245-9220-d77541ced9c0) \
 *This is the interface of the addon*
 
 ## How to use
@@ -32,17 +33,16 @@ On top there are preview mode buttons:
 
 ## Others buttons(Advanced)
 Advanced Dropdown: \
-![image](https://github.com/zNightlord/AnimCache-user/assets/61040487/7d2f47b2-168c-4b12-b025-80bb5181474a)
-Auto Update: enable shot change, rig hide update on frame scrubbing 
-Toggle GeoObject/ Armature: Switching between the current armature and the geometry node object.
-Mesh and proxy collections: collections for storing the objects for the addon to use
+![image](https://github.com/zNightlord/AnimCache-user/assets/61040487/7d2f47b2-168c-4b12-b025-80bb5181474a) \
+Auto Update: enable shot change, rig hide update on frame scrubbing/ \
+Toggle GeoObject/ Armature: Switching between the current armature and the geometry node object. \
+Mesh and proxy collections: collections for storing the objects for the addon to use. \
 
 
 Fit frame range: \
 ![image](https://github.com/zNightlord/AnimCache-user/assets/61040487/bd88956c-7546-4fcc-b9af-e37908f58790)
-- Scene: take your current scene start and end to your active cache shot.
-- Shot: take your active Blender shot start and end to your active cache shot.
-
+- Scene: take your current scene start and end to your active cache shot. \
+- Shot: take your active Blender shot start and end to your active cache shot. \
 
 # Extras
 ## Advanced Settings
