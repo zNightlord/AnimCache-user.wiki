@@ -30,10 +30,17 @@ On top there are preview mode buttons:
 - Proxy: preview the proxy objects for performance.
 - Deform: original rig mesh, default.
 
-## Others buttons
-Fit frame range
+## Others buttons(Advanced)
+Advanced Dropdown:
+![image](https://github.com/zNightlord/AnimCache-user/assets/61040487/7d2f47b2-168c-4b12-b025-80bb5181474a)
+Auto Update: enable shot change, rig hide update on frame scrubbing 
+
+
+Fit frame range:
+![image](https://github.com/zNightlord/AnimCache-user/assets/61040487/bd88956c-7546-4fcc-b9af-e37908f58790)
 - Scene: take your current scene start and end to your active cache shot.
 - Shot: take your active Blender shot start and end to your active cache shot.
+
 
 # Extras
 ## Advanced Settings
